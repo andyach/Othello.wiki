@@ -2,9 +2,12 @@
 ## second header
 ### third header
 This is another none header line.
-`This is code?`\n
-**this is bold**\n
-_this is italics_\n
+`This is code?`
+
+**this is bold**
+
+_this is italics_
+
 > This is a block quote
 
 ***
