@@ -3,7 +3,8 @@
 ### third header
 This is another none header line.
 
-    This is code?
+    for i in range(10):
+        do something with i
 
 **this is bold**
 
